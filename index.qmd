@@ -1,27 +1,23 @@
 ---
-title: "Hi, I'm [Your Name Here]"
+title: "Hi, I'm Rosarie Maramag"
 ---
 
+![](images/clipboard-3220806672.png)
 
-::: {.columns}
-::: {.column width="30%"}
-![](https://placehold.co/530x530?text=images/headshot.jpg){width=100% style="border-radius: 50%;"}
-:::
+:::: columns
 ::: {.column width="70%" style="padding-left: 3rem;"}
-I'm a [your profession or area of focus]. I specialize in transforming complex information into clear, engaging, and actionable insights.
+I'm a Merchandise & Marketing Strategist. I specialize in transforming complex information into clear, engaging, and actionable insights.
 :::
-:::
+::::
 
 ## About Me
 
-I hold a <span class="highlight">[Your Degree or Current Program]</span> from [Your Institution].
-
-
+I hold a [Bachelors in Business Administration with a conentration in Marketing]{.highlight} from Cal State Fullerton.
 
 ## Let's Connect
 
-You can [email me](mailto:you@example.com) or connect on [LinkedIn](https://www.linkedin.com/in/your-profile).
+You can [email me](Roseymaramag@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/rosariem/).
 
----
+------------------------------------------------------------------------
 
 *Welcome to my portfolio.*
