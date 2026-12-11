@@ -2,6 +2,7 @@ project:
   type: website
 
 website:
+  google-analytics: "G-ZMZ5VNZRC2"
   title: "YOUR NAME"
   navbar:
     left:
