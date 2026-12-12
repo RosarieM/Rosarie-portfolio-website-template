@@ -1,22 +1,75 @@
 ---
-title: "Marketing Analytics"
-listing: 
-  contents: listings
-  type: grid
-  categories: true
-  sort: 
-    - "index desc"
+title: "Marketing Analytics: Girls' Tops Price Analysis"
+format: html
 ---
 
-Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.
+```{r}
+#| include: false
+prices <- read.csv("price_comparison.csv", stringsAsFactors = FALSE)
+prices$mid <- (prices$low + prices$high) / 2
+mid_tab <- tapply(prices$mid, list(prices$item, prices$retailer), mean)
+```
 
-Whether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies.
+## Summary
 
-## What You’ll Find
+I compared the price points on girls' tops (sizes 2T to 6X) at Burlington, Ross, and Target to find where Burlington can win on value and where it can lead on trend. Burlington's customers are usually one to three years behind trends, so my goal was to find styles that are proven in the market but still feel fresh to them.
 
-- **Campaign Performance Analysis:** Evaluating the effectiveness of digital marketing efforts using data.
-- **Data Visualization:** Turning raw datasets into intuitive dashboards and reports.
-- **Marketing Mix & Attribution:** Exploring how different channels contribute to success.
-- **Customer & Market Insights:** Using analytics to better understand user behavior and optimize experiences.
+**Main finding:** Burlington is the lowest or tied for lowest on every item type I compared. Target's price midpoint is about 50% higher on character tees, about 173% higher on plain tees, and about 122% higher on two-piece sets. That gap leaves Burlington room to offer on-trend styles without being undercut on price.
 
----
+## The data
+
+I recorded the price range for four item types at each retailer. Target had no 2-3 pack tees in my comparison, so that item has no Target price.
+
+```{r}
+#| echo: false
+prices$range <- sprintf("$%.2f to $%.2f", prices$low, prices$high)
+knitr::kable(prices[, c("item", "retailer", "range")],
+             col.names = c("Item", "Retailer", "Price range"))
+```
+
+## Price midpoint by retailer
+
+I used the middle of each price range to compare retailers on one number.
+
+```{r}
+#| echo: false
+#| fig-width: 9
+#| fig-height: 5
+m <- t(mid_tab)
+m[is.na(m)] <- 0
+cols <- c("#E10600", "#1A1A1A", "#999999")
+barplot(m, beside = TRUE, col = cols, ylim = c(0, 22),
+        ylab = "Midpoint of price range ($)",
+        main = "Girls' tops 2T-6X: price midpoint by retailer",
+        cex.names = 0.8)
+legend("topleft", legend = rownames(m), fill = cols, bty = "n")
+```
+
+## How much more does Target charge?
+
+```{r}
+#| echo: false
+b <- prices[prices$retailer == "Burlington", c("item", "mid")]
+t <- prices[prices$retailer == "Target", c("item", "mid")]
+gap <- merge(b, t, by = "item", suffixes = c("_b", "_t"))
+gap$premium <- round(100 * (gap$mid_t / gap$mid_b - 1))
+knitr::kable(gap, col.names = c("Item", "Burlington midpoint ($)",
+                                "Target midpoint ($)",
+                                "Target premium over Burlington (%)"))
+```
+
+## Style opportunities for Burlington
+
+From my shopping of the competition, these trends are proven but not yet strong at Burlington:
+
+- Peplum tops (a Y2K comeback)
+- Crocheted tops
+- Character prints, especially Lilo & Stitch and Bluey
+- Vacation prints
+- Sets paired with accessories
+
+## Limits
+
+This is a small, hand-collected comparison of price ranges, not a full sales analysis. Ranges are from one point in time, and a midpoint is a simple way to compare them. A next step would be to add unit sales and margin data to see which of these opportunities would earn the most.
+
+The data and code for this page are in my [GitHub repository](https://github.com/RosarieM/Rosarie-portfolio-website-template).

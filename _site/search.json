@@ -257,5 +257,47 @@
     "title": "Marketing Analytics",
     "section": "What You’ll Find",
     "text": "What You’ll Find\n\nCampaign Performance Analysis: Evaluating the effectiveness of digital marketing efforts using data.\nData Visualization: Turning raw datasets into intuitive dashboards and reports.\nMarketing Mix & Attribution: Exploring how different channels contribute to success.\nCustomer & Market Insights: Using analytics to better understand user behavior and optimize experiences."
+  },
+  {
+    "objectID": "marketing-analytics.html#summary",
+    "href": "marketing-analytics.html#summary",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "Summary",
+    "text": "Summary\nI compared the price points on girls’ tops (sizes 2T to 6X) at Burlington, Ross, and Target to find where Burlington can win on value and where it can lead on trend. Burlington’s customers are usually one to three years behind trends, so my goal was to find styles that are proven in the market but still feel fresh to them.\nMain finding: Burlington is the lowest or tied for lowest on every item type I compared. Target’s price midpoint is about 50% higher on character tees, about 173% higher on plain tees, and about 122% higher on two-piece sets. That gap leaves Burlington room to offer on-trend styles without being undercut on price."
+  },
+  {
+    "objectID": "marketing-analytics.html#the-data",
+    "href": "marketing-analytics.html#the-data",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "The data",
+    "text": "The data\nI recorded the price range for four item types at each retailer. Target had no 2-3 pack tees in my comparison, so that item has no Target price.\n\n\nWarning in attr(x, \"align\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nWarning in attr(x, \"format\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\n\n\n\nItem\nRetailer\nPrice range\n\n\n\n\nSingle Tee with Character\nBurlington\n$3.99 to $7.99\n\n\nSingle Tee with Character\nRoss\n$3.99 to $8.99\n\n\nSingle Tee with Character\nTarget\n$8.00 to $10.00\n\n\nSingle Tee\nBurlington\n$3.99 to $6.99\n\n\nSingle Tee\nRoss\n$3.99 to $10.99\n\n\nSingle Tee\nTarget\n$10.00 to $20.00\n\n\n2-3 Pack Tees\nBurlington\n$8.99 to $12.99\n\n\n2-3 Pack Tees\nRoss\n$8.99 to $12.99\n\n\n2 Piece Match Set\nBurlington\n$7.99 to $9.99\n\n\n2 Piece Match Set\nRoss\n$7.99 to $12.99\n\n\n2 Piece Match Set\nTarget\n$15.00 to $25.00"
+  },
+  {
+    "objectID": "marketing-analytics.html#price-midpoint-by-retailer",
+    "href": "marketing-analytics.html#price-midpoint-by-retailer",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "Price midpoint by retailer",
+    "text": "Price midpoint by retailer\nI used the middle of each price range to compare retailers on one number."
+  },
+  {
+    "objectID": "marketing-analytics.html#how-much-more-does-target-charge",
+    "href": "marketing-analytics.html#how-much-more-does-target-charge",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "How much more does Target charge?",
+    "text": "How much more does Target charge?\n\n\nWarning in attr(x, \"align\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nWarning in attr(x, \"format\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\n\n\n\n\n\n\n\n\n\nItem\nBurlington midpoint (\\()| Target midpoint (\\))\nTarget premium over Burlington (%)\n\n\n\n\n\n2 Piece Match Set\n8.99\n20\n122\n\n\nSingle Tee\n5.49\n15\n173\n\n\nSingle Tee with Character\n5.99\n9\n50"
+  },
+  {
+    "objectID": "marketing-analytics.html#style-opportunities-for-burlington",
+    "href": "marketing-analytics.html#style-opportunities-for-burlington",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "Style opportunities for Burlington",
+    "text": "Style opportunities for Burlington\nFrom my shopping of the competition, these trends are proven but not yet strong at Burlington:\n\nPeplum tops (a Y2K comeback)\nCrocheted tops\nCharacter prints, especially Lilo & Stitch and Bluey\nVacation prints\nSets paired with accessories"
+  },
+  {
+    "objectID": "marketing-analytics.html#limits",
+    "href": "marketing-analytics.html#limits",
+    "title": "Marketing Analytics: Girls’ Tops Price Analysis",
+    "section": "Limits",
+    "text": "Limits\nThis is a small, hand-collected comparison of price ranges, not a full sales analysis. Ranges are from one point in time, and a midpoint is a simple way to compare them. A next step would be to add unit sales and margin data to see which of these opportunities would earn the most.\nThe data and code for this page are in my GitHub repository."
   }
 ]
