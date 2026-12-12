@@ -1,0 +1,47 @@
+---
+title: "Codebook"
+format: html
+---
+
+This codebook describes every data file used in my reports. `price_comparison.csv` is in the main folder of the repository, and the two traffic files are in the `data` folder.
+
+## price_comparison.csv
+
+Used in the Marketing Analytics report. I recorded these price ranges while comparing girls' tops (sizes 2T to 6X) at three retailers.
+
+| Variable | Type | Description |
+|---|---|---|
+| item | text | Item type: Single Tee with Character, Single Tee, 2-3 Pack Tees, or 2 Piece Match Set |
+| retailer | text | Burlington, Ross, or Target |
+| low | number | Lowest price seen for that item, in US dollars |
+| high | number | Highest price seen for that item, in US dollars |
+
+**Missing data:** Target had no 2-3 Pack Tees in my comparison, so that combination has no row.
+
+**Derived variable:** `mid` is the midpoint of each price range, (low + high) / 2. It is calculated in `marketing-analytics.qmd`.
+
+## data/traffic_sources.csv
+
+Used in the Website Traffic Analytics report. Exported from Google Analytics (GA4): Reports, Acquisition, Traffic acquisition.
+
+| Variable | Type | Description |
+|---|---|---|
+| source | text | Channel that brought the visitor, such as Direct or Organic Social |
+| users | number | Number of users from that source |
+
+## data/top_pages.csv
+
+Exported from GA4: Reports, Engagement, Pages and screens.
+
+| Variable | Type | Description |
+|---|---|---|
+| page | text | Page title or path |
+| views | number | Number of views of that page |
+
+The two traffic files start empty because tracking began in December 2026. Rows are added as data arrives.
+
+## How to reproduce
+
+1. Install R and Quarto.
+2. Open the project and run `quarto render`.
+3. The reports are built from the data files above.
