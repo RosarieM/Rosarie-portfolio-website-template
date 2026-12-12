@@ -1,0 +1,113 @@
+---
+title: "Retention Marketing: Revolve"
+subtitle: "Strengthening loyalty and repeat purchases"
+author: "Rosarie Maramag"
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: true
+    transition: fade
+    footer: "Rosarie Maramag | Digital Marketing | Mock project"
+    title-slide-attributes:
+      data-background-color: "#000000"
+---
+
+## Why retention
+
+Revolve already has a rewards program that shoppers like. My question: **how do we get members to come back more often and feel more connected to it?**
+
+This is a concept project I built to practice retention strategy for a fashion brand.
+
+## Agenda
+
+1. Evaluating the current program
+2. Campaign goals
+3. Strategy: what to keep and what to add
+4. Expansion ideas
+5. Measuring success
+
+## What works today
+
+- Simple, motivating point system
+- Lifestyle-aligned brand experiences
+- Strong loyalty and tier progression
+- Exclusive stylist and event access
+
+## Where it falls short
+
+- Limited personalization in perks
+- Perks can feel repetitive or static
+- No gamification or voting options
+- Few reactivation touchpoints
+
+## Opportunities and threats
+
+**Opportunities:** personalized brand and style perks, AI tools and quick style quizzes, special occasion bonuses, event tier expansion
+
+**Threats:** competitors with more interactive rewards, discount and reward fatigue, limited emotional connection, underused data from user behavior
+
+## Campaign goals
+
+1. Strengthen customer loyalty
+2. Drive repeat purchases
+3. Deepen personalization
+4. Elevate the VIP and Elite experience
+5. Boost program engagement
+
+## Strategy: keep and enhance
+
+::: columns
+::: {.column width="50%"}
+**Keep**
+
+- Points system
+- Star, VIP, and Elite tiers
+- Core perks: early access, triple points, stylist, events
+:::
+::: {.column width="50%"}
+**Enhance**
+
+- Personalization
+- User engagement
+- Reactivation campaigns
+- Emotional loyalty building
+:::
+:::
+
+## Keep the core simple
+
+- Earn points for every dollar spent
+- 2,000 points = a $20 reward
+- It is clear and motivating, so I would not change it
+
+## Add-ons that personalize
+
+- **Favorite brands and styles** for early access to new drops
+- **Early sale access** based on shopping history
+- **Vote on the next Brand of the Month**, with 3x points on that brand
+- **Birthday and Revolve-versary** bonus points days
+
+## Add-ons that engage
+
+- **Quick style quizzes** with new seasonal themes and small point bonuses
+- **"Complete the Look"** AI outfit suggestions based on items in the cart
+- **Personalized mood boards** by trend, season, or occasion that members can save, shop, or share
+
+## Expansion ideas
+
+- **Local pop-ups (VIP and Elite):** early product previews, styling sessions, and exclusive merch in major cities
+- **Major events (Elite):** invites to shows, fashion weeks, and Revolve festivals
+- Event recaps featuring members to build social proof
+
+## How I would measure success
+
+- Program engagement: log-ins and redemptions
+- Percent of members moving up tiers (Star to VIP to Elite)
+- Repeat purchase rate
+- Survey feedback after stylist sessions
+
+## Thank you
+
+Rosarie Maramag
+
+roseymaramag@gmail.com

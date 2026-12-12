@@ -13,7 +13,11 @@ website:
       - text: "Strategic Marketing"
         href: strategic-marketing.qmd
       - text: "Résumé"
-        href: resume.qmd
+        href: resume.qmd       
+      - text: "Website Traffic Analytics"
+        href: traffic-analytics.qmd
+      - text: "Presentation"
+        href: presentation.qmd
 
 
 format:

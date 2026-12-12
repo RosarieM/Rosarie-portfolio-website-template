@@ -1,0 +1,77 @@
+---
+title: "Website Traffic Analytics"
+format: html
+---
+
+```{r}
+#| include: false
+read_safe <- function(f) tryCatch(read.csv(f, stringsAsFactors = FALSE), error = function(e) data.frame())
+sources <- read_safe("data/traffic_sources.csv")
+pages   <- read_safe("data/top_pages.csv")
+has_sources <- all(c("source", "users") %in% names(sources)) && nrow(sources) > 0
+has_pages   <- all(c("page", "views") %in% names(pages)) && nrow(pages) > 0
+```
+
+## Summary
+
+I installed Google Analytics (GA4) on my portfolio website in December 2026 to see how people find my work and which pages they spend time on. My audience is hiring managers in beauty and fashion marketing and merchandising, so I am watching two things: where visitors come from (LinkedIn, direct links, search) and which projects they open first.
+
+```{r}
+#| echo: false
+#| output: asis
+if (has_sources) {
+  total <- sum(sources$users)
+  top   <- sources[which.max(sources$users), ]
+  cat(sprintf(
+    "So far the site has had **%d users** across **%d traffic sources**. The top source is **%s** with %d users (%.0f%% of visits).",
+    total, nrow(sources), top$source, top$users, 100 * top$users / total
+  ))
+} else {
+  cat("Tracking is live. Google Analytics usually needs 24 to 48 hours after launch to start reporting, and I am still collecting my first visits, so the charts below will fill in once I add my exported numbers.")
+}
+```
+
+## What I track
+
+| Metric | What it tells me | What I do with it |
+|---|---|---|
+| Users by traffic source | Where visitors come from | Put more effort into the channels that bring real visits |
+| Views by page | Which pages and projects get opened | Move the most-viewed work higher on my site |
+| Device type | Whether people use phones or computers | Check that my Canva site and this site read well on that screen |
+
+## Where visitors come from
+
+```{r}
+#| echo: false
+if (has_sources) {
+  s <- sources[order(sources$users), ]
+  par(mar = c(5, 10, 4, 2))
+  barplot(s$users, names.arg = s$source, horiz = TRUE, las = 1,
+          col = "#E10600", main = "Users by traffic source", xlab = "Users")
+}
+```
+
+## Most viewed pages
+
+```{r}
+#| echo: false
+if (has_pages) {
+  p <- pages[order(pages$views), ]
+  par(mar = c(5, 12, 4, 2))
+  barplot(p$views, names.arg = p$page, horiz = TRUE, las = 1,
+          col = "#1A1A1A", main = "Views by page", xlab = "Views")
+}
+```
+
+## How I will use this data
+
+- **If most visits come from LinkedIn or direct links I share,** I will keep sharing my site in job applications and posts, because that is what is working.
+- **If most visitors are on phones,** I will check every page of my Canva site on a mobile screen before sending it to employers.
+- **If one project gets the most views,** I will feature it first on my home page.
+- **If few people reach my Resume or Buying pages,** I will add clearer buttons to them from the home page.
+
+## Limits
+
+This is an early snapshot with a small number of visits, and it includes my own test visits, so I treat it as a rough picture and not a trend. I will keep tracking as I send the site to more employers.
+
+The data and code for this page are in my [GitHub repository](https://github.com/RosarieM/Rosarie-portfolio-website-template).

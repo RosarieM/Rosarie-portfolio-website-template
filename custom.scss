@@ -1,0 +1,30 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #1a1a1a;
+$link-color: #e10600;
+$presentation-heading-color: #e10600;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 34px;
+
+/*-- scss:rules --*/
+#title-slide h1.title {
+  color: #e10600;
+  font-size: 2.2em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+#title-slide .subtitle,
+#title-slide .author,
+#title-slide .date {
+  color: #ffffff;
+}
+.reveal h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 3px solid #1a1a1a;
+  padding-bottom: 0.2em;
+}
+.reveal .footer {
+  color: #777777;
+  font-size: 0.45em;
+}
