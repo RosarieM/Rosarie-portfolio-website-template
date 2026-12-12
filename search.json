@@ -1,24 +1,206 @@
 [
   {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics",
-    "section": "",
-    "text": "Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.\nWhether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies."
+    "objectID": "traffic-analytics.html#summary",
+    "href": "traffic-analytics.html#summary",
+    "title": "Website Traffic Analytics",
+    "section": "Summary",
+    "text": "Summary\nI installed Google Analytics (GA4) on my portfolio website in December 2026 to see how people find my work and which pages they spend time on. My audience is hiring managers in beauty and fashion marketing and merchandising, so I am watching two things: where visitors come from (LinkedIn, direct links, search) and which projects they open first.\nTracking is live. Google Analytics usually needs 24 to 48 hours after launch to start reporting, and I am still collecting my first visits, so the charts below will fill in once I add my exported numbers."
   },
   {
-    "objectID": "marketing-analytics.html#what-youll-find",
-    "href": "marketing-analytics.html#what-youll-find",
-    "title": "Marketing Analytics",
-    "section": "What You’ll Find",
-    "text": "What You’ll Find\n\nCampaign Performance Analysis: Evaluating the effectiveness of digital marketing efforts using data.\nData Visualization: Turning raw datasets into intuitive dashboards and reports.\nMarketing Mix & Attribution: Exploring how different channels contribute to success.\nCustomer & Market Insights: Using analytics to better understand user behavior and optimize experiences."
+    "objectID": "traffic-analytics.html#what-i-track",
+    "href": "traffic-analytics.html#what-i-track",
+    "title": "Website Traffic Analytics",
+    "section": "What I track",
+    "text": "What I track\n\n\n\n\n\n\n\n\nMetric\nWhat it tells me\nWhat I do with it\n\n\n\n\nUsers by traffic source\nWhere visitors come from\nPut more effort into the channels that bring real visits\n\n\nViews by page\nWhich pages and projects get opened\nMove the most-viewed work higher on my site\n\n\nDevice type\nWhether people use phones or computers\nCheck that my Canva site and this site read well on that screen"
   },
   {
-    "objectID": "contact-us/thank-you.html",
-    "href": "contact-us/thank-you.html",
-    "title": "Thank you",
+    "objectID": "traffic-analytics.html#where-visitors-come-from",
+    "href": "traffic-analytics.html#where-visitors-come-from",
+    "title": "Website Traffic Analytics",
+    "section": "Where visitors come from",
+    "text": "Where visitors come from"
+  },
+  {
+    "objectID": "traffic-analytics.html#most-viewed-pages",
+    "href": "traffic-analytics.html#most-viewed-pages",
+    "title": "Website Traffic Analytics",
+    "section": "Most viewed pages",
+    "text": "Most viewed pages"
+  },
+  {
+    "objectID": "traffic-analytics.html#how-i-will-use-this-data",
+    "href": "traffic-analytics.html#how-i-will-use-this-data",
+    "title": "Website Traffic Analytics",
+    "section": "How I will use this data",
+    "text": "How I will use this data\n\nIf most visits come from LinkedIn or direct links I share, I will keep sharing my site in job applications and posts, because that is what is working.\nIf most visitors are on phones, I will check every page of my Canva site on a mobile screen before sending it to employers.\nIf one project gets the most views, I will feature it first on my home page.\nIf few people reach my Resume or Buying pages, I will add clearer buttons to them from the home page."
+  },
+  {
+    "objectID": "traffic-analytics.html#limits",
+    "href": "traffic-analytics.html#limits",
+    "title": "Website Traffic Analytics",
+    "section": "Limits",
+    "text": "Limits\nThis is an early snapshot with a small number of visits, and it includes my own test visits, so I treat it as a rough picture and not a trend. I will keep tracking as I send the site to more employers.\nThe data and code for this page are in my GitHub repository."
+  },
+  {
+    "objectID": "contact-us/contact-us.html",
+    "href": "contact-us/contact-us.html",
+    "title": "Contact Us",
     "section": "",
-    "text": "Form submitted."
+    "text": "Template"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Hi, I’m Rosarie Maramag",
+    "section": "About Me",
+    "text": "About Me\nI hold a Bachelors in Business Administration with a conentration in Marketing from Cal State Fullerton."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Hi, I’m Rosarie Maramag",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nYou can email me or connect on LinkedIn.\n\nWelcome to my portfolio."
+  },
+  {
+    "objectID": "resume/Resume.html",
+    "href": "resume/Resume.html",
+    "title": "Professional Summary",
+    "section": "",
+    "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
+  },
+  {
+    "objectID": "listings/05-social-media-engagement.html",
+    "href": "listings/05-social-media-engagement.html",
+    "title": "Social Media Engagement Analysis",
+    "section": "",
+    "text": "Overview\nThis analysis examined engagement metrics across multiple social media platforms to identify content trends, audience preferences, and posting strategies that drive performance.\n\n\n\n\nLearning Outcomes\n\nAggregate and clean social media data.\n\nIdentify high-performing content formats.\n\nUnderstand audience behavior and peak times.\n\nSupport social strategy with data-backed recommendations.\n\nVisualize results in an executive summary.\n\n\n\n\nKey Skills Gained\n\nSocial analytics\n\nPlatform metric APIs\n\nContent performance tracking\n\nAudience insights\n\nStrategic planning"
+  },
+  {
+    "objectID": "listings/03-customer-segmentation-clustering.html",
+    "href": "listings/03-customer-segmentation-clustering.html",
+    "title": "Customer Segmentation Using Clustering",
+    "section": "",
+    "text": "Overview\nIn this analysis, customer data was segmented using clustering algorithms to identify meaningful groups. These segments informed targeting strategies and personalization efforts.\n\n\n\n\nLearning Outcomes\n\nClean and prepare customer-level data.\n\nApply clustering techniques to group similar customers.\n\nInterpret clusters to define marketing personas.\n\nRecommend tailored messaging strategies.\n\nSupport targeted campaign development.\n\n\n\n\nKey Skills Gained\n\nK-means clustering\n\nData preprocessing\n\nCustomer profiling\n\nMarket segmentation strategy\n\nR or Python for machine learning"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "Warning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nYou can view a PDF version of my résumé here.\n\nProfessional Summary\nResults-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nCollege / Department\nInstitution\n\n\n\n\n[Your Degree]\n[Start – Graduation Year]\n[Your College or Department]\n[Your University]\n\n\n[Previous Degree or Certification]\n[Start – End Year]\n[Your College or Department]\n[Your University]\n\n\n\n\n\nWork Experience\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Responsibility or accomplishment #3]\n\n[Technical tools, collaboration, or outcomes]\n\n[Any metrics, impacts, or stakeholder involvement]\n\n\n\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Team leadership, training, or development]\n\n[Projects involving marketing, data, or web technologies]\n\n[Toolset used or strategies implemented]"
+  },
+  {
+    "objectID": "presentation.html#why-retention",
+    "href": "presentation.html#why-retention",
+    "title": "Retention Marketing: Revolve",
+    "section": "Why retention",
+    "text": "Why retention\nRevolve already has a rewards program that shoppers like. My question: how do we get members to come back more often and feel more connected to it?\nThis is a concept project I built to practice retention strategy for a fashion brand."
+  },
+  {
+    "objectID": "presentation.html#agenda",
+    "href": "presentation.html#agenda",
+    "title": "Retention Marketing: Revolve",
+    "section": "Agenda",
+    "text": "Agenda\n\nEvaluating the current program\nCampaign goals\nStrategy: what to keep and what to add\nExpansion ideas\nMeasuring success"
+  },
+  {
+    "objectID": "presentation.html#what-works-today",
+    "href": "presentation.html#what-works-today",
+    "title": "Retention Marketing: Revolve",
+    "section": "What works today",
+    "text": "What works today\n\nSimple, motivating point system\nLifestyle-aligned brand experiences\nStrong loyalty and tier progression\nExclusive stylist and event access"
+  },
+  {
+    "objectID": "presentation.html#where-it-falls-short",
+    "href": "presentation.html#where-it-falls-short",
+    "title": "Retention Marketing: Revolve",
+    "section": "Where it falls short",
+    "text": "Where it falls short\n\nLimited personalization in perks\nPerks can feel repetitive or static\nNo gamification or voting options\nFew reactivation touchpoints"
+  },
+  {
+    "objectID": "presentation.html#opportunities-and-threats",
+    "href": "presentation.html#opportunities-and-threats",
+    "title": "Retention Marketing: Revolve",
+    "section": "Opportunities and threats",
+    "text": "Opportunities and threats\nOpportunities: personalized brand and style perks, AI tools and quick style quizzes, special occasion bonuses, event tier expansion\nThreats: competitors with more interactive rewards, discount and reward fatigue, limited emotional connection, underused data from user behavior"
+  },
+  {
+    "objectID": "presentation.html#campaign-goals",
+    "href": "presentation.html#campaign-goals",
+    "title": "Retention Marketing: Revolve",
+    "section": "Campaign goals",
+    "text": "Campaign goals\n\nStrengthen customer loyalty\nDrive repeat purchases\nDeepen personalization\nElevate the VIP and Elite experience\nBoost program engagement"
+  },
+  {
+    "objectID": "presentation.html#strategy-keep-and-enhance",
+    "href": "presentation.html#strategy-keep-and-enhance",
+    "title": "Retention Marketing: Revolve",
+    "section": "Strategy: keep and enhance",
+    "text": "Strategy: keep and enhance\n\n\nKeep\n\nPoints system\nStar, VIP, and Elite tiers\nCore perks: early access, triple points, stylist, events\n\n\nEnhance\n\nPersonalization\nUser engagement\nReactivation campaigns\nEmotional loyalty building"
+  },
+  {
+    "objectID": "presentation.html#keep-the-core-simple",
+    "href": "presentation.html#keep-the-core-simple",
+    "title": "Retention Marketing: Revolve",
+    "section": "Keep the core simple",
+    "text": "Keep the core simple\n\nEarn points for every dollar spent\n2,000 points = a $20 reward\nIt is clear and motivating, so I would not change it"
+  },
+  {
+    "objectID": "presentation.html#add-ons-that-personalize",
+    "href": "presentation.html#add-ons-that-personalize",
+    "title": "Retention Marketing: Revolve",
+    "section": "Add-ons that personalize",
+    "text": "Add-ons that personalize\n\nFavorite brands and styles for early access to new drops\nEarly sale access based on shopping history\nVote on the next Brand of the Month, with 3x points on that brand\nBirthday and Revolve-versary bonus points days"
+  },
+  {
+    "objectID": "presentation.html#add-ons-that-engage",
+    "href": "presentation.html#add-ons-that-engage",
+    "title": "Retention Marketing: Revolve",
+    "section": "Add-ons that engage",
+    "text": "Add-ons that engage\n\nQuick style quizzes with new seasonal themes and small point bonuses\n“Complete the Look” AI outfit suggestions based on items in the cart\nPersonalized mood boards by trend, season, or occasion that members can save, shop, or share"
+  },
+  {
+    "objectID": "presentation.html#expansion-ideas",
+    "href": "presentation.html#expansion-ideas",
+    "title": "Retention Marketing: Revolve",
+    "section": "Expansion ideas",
+    "text": "Expansion ideas\n\nLocal pop-ups (VIP and Elite): early product previews, styling sessions, and exclusive merch in major cities\nMajor events (Elite): invites to shows, fashion weeks, and Revolve festivals\nEvent recaps featuring members to build social proof"
+  },
+  {
+    "objectID": "presentation.html#how-i-would-measure-success",
+    "href": "presentation.html#how-i-would-measure-success",
+    "title": "Retention Marketing: Revolve",
+    "section": "How I would measure success",
+    "text": "How I would measure success\n\nProgram engagement: log-ins and redemptions\nPercent of members moving up tiers (Star to VIP to Elite)\nRepeat purchase rate\nSurvey feedback after stylist sessions"
+  },
+  {
+    "objectID": "presentation.html#thank-you",
+    "href": "presentation.html#thank-you",
+    "title": "Retention Marketing: Revolve",
+    "section": "Thank you",
+    "text": "Thank you\nRosarie Maramag\nroseymaramag@gmail.com"
+  },
+  {
+    "objectID": "listings/02-seo-benchmarking-analysis.html",
+    "href": "listings/02-seo-benchmarking-analysis.html",
+    "title": "SEO Benchmarking Analysis",
+    "section": "",
+    "text": "Overview\nThis project compared SEO performance across competitors, highlighting keyword gaps, backlink profiles, and content effectiveness. Insights were used to guide an improved content and SEO strategy.\n\n\n\n\nLearning Outcomes\n\nIdentify keyword opportunities through competitive research.\n\nTrack and compare domain authority and page rankings.\n\nRecommend on-page SEO improvements.\n\nDesign a data-driven SEO content strategy.\n\nVisualize competitor positioning.\n\n\n\n\nKey Skills Gained\n\nKeyword research\n\nWeb scraping & data cleaning\n\nSEO analysis tools\n\nData storytelling\n\nStrategy development"
+  },
+  {
+    "objectID": "listings/04-funnel-attribution-model.html",
+    "href": "listings/04-funnel-attribution-model.html",
+    "title": "Marketing Funnel Attribution Model",
+    "section": "",
+    "text": "Overview\nThis project developed a marketing attribution model to assign credit to touchpoints throughout the conversion journey. The insights supported channel optimization and budget reallocation.\n\n\n\n\nLearning Outcomes\n\nTrack multi-touch customer journeys.\n\nModel attribution using first-touch, last-touch, and linear approaches.\n\nVisualize funnel performance.\n\nQuantify channel impact on conversion.\n\nGuide future campaign investment decisions.\n\n\n\n\nKey Skills Gained\n\nAttribution modeling\n\nFunnel analysis\n\nData visualization\n\nCampaign performance analysis\n\nR or Python analytics pipelines"
+  },
+  {
+    "objectID": "listings/01-campaign-insights-dashboard.html",
+    "href": "listings/01-campaign-insights-dashboard.html",
+    "title": "Campaign Insights Dashboard",
+    "section": "",
+    "text": "Overview\nThis project involved building a dashboard to track and visualize marketing campaign performance. Metrics like click-through rate, conversion rate, and ROI were tracked across channels using R and Tableau.\n\n\n\n\nLearning Outcomes\n\nVisualize and monitor key marketing metrics.\n\nAnalyze performance trends across multiple campaigns.\n\nIdentify high- and low-performing segments.\n\nCommunicate insights through interactive visuals.\n\nDevelop data-informed recommendations.\n\n\n\n\nKey Skills Gained\n\nDashboard development\n\nCampaign analytics\n\nData wrangling in R\n\nTableau or R Shiny visualization\n\nPerformance measurement"
   },
   {
     "objectID": "strategic-marketing.html",
@@ -56,73 +238,24 @@
     "text": "[Project Title 4: Client Consulting & Campaign Optimization]\nI collaborated with a client to assess and optimize their existing marketing efforts. Through audits, persona development, and campaign refinement, I helped improve ROI and audience engagement.\nSkills Demonstrated:\n\nClient Consulting: Provided clear insights and strategic guidance.\nPersona Development: Built target personas to guide messaging.\nCampaign Optimization: Identified and addressed areas of underperformance.\nData-Driven Adjustments: Leveraged analytics to refine tactics."
   },
   {
-    "objectID": "listings/01-campaign-insights-dashboard.html",
-    "href": "listings/01-campaign-insights-dashboard.html",
-    "title": "Campaign Insights Dashboard",
+    "objectID": "contact-us/thank-you.html",
+    "href": "contact-us/thank-you.html",
+    "title": "Thank you",
     "section": "",
-    "text": "Overview\nThis project involved building a dashboard to track and visualize marketing campaign performance. Metrics like click-through rate, conversion rate, and ROI were tracked across channels using R and Tableau.\n\n\n\n\nLearning Outcomes\n\nVisualize and monitor key marketing metrics.\n\nAnalyze performance trends across multiple campaigns.\n\nIdentify high- and low-performing segments.\n\nCommunicate insights through interactive visuals.\n\nDevelop data-informed recommendations.\n\n\n\n\nKey Skills Gained\n\nDashboard development\n\nCampaign analytics\n\nData wrangling in R\n\nTableau or R Shiny visualization\n\nPerformance measurement"
+    "text": "Form submitted."
   },
   {
-    "objectID": "listings/04-funnel-attribution-model.html",
-    "href": "listings/04-funnel-attribution-model.html",
-    "title": "Marketing Funnel Attribution Model",
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
     "section": "",
-    "text": "Overview\nThis project developed a marketing attribution model to assign credit to touchpoints throughout the conversion journey. The insights supported channel optimization and budget reallocation.\n\n\n\n\nLearning Outcomes\n\nTrack multi-touch customer journeys.\n\nModel attribution using first-touch, last-touch, and linear approaches.\n\nVisualize funnel performance.\n\nQuantify channel impact on conversion.\n\nGuide future campaign investment decisions.\n\n\n\n\nKey Skills Gained\n\nAttribution modeling\n\nFunnel analysis\n\nData visualization\n\nCampaign performance analysis\n\nR or Python analytics pipelines"
+    "text": "Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.\nWhether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies."
   },
   {
-    "objectID": "listings/02-seo-benchmarking-analysis.html",
-    "href": "listings/02-seo-benchmarking-analysis.html",
-    "title": "SEO Benchmarking Analysis",
-    "section": "",
-    "text": "Overview\nThis project compared SEO performance across competitors, highlighting keyword gaps, backlink profiles, and content effectiveness. Insights were used to guide an improved content and SEO strategy.\n\n\n\n\nLearning Outcomes\n\nIdentify keyword opportunities through competitive research.\n\nTrack and compare domain authority and page rankings.\n\nRecommend on-page SEO improvements.\n\nDesign a data-driven SEO content strategy.\n\nVisualize competitor positioning.\n\n\n\n\nKey Skills Gained\n\nKeyword research\n\nWeb scraping & data cleaning\n\nSEO analysis tools\n\nData storytelling\n\nStrategy development"
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Résumé",
-    "section": "",
-    "text": "Warning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nYou can view a PDF version of my résumé here.\n\nProfessional Summary\nResults-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nCollege / Department\nInstitution\n\n\n\n\n[Your Degree]\n[Start – Graduation Year]\n[Your College or Department]\n[Your University]\n\n\n[Previous Degree or Certification]\n[Start – End Year]\n[Your College or Department]\n[Your University]\n\n\n\n\n\nWork Experience\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Responsibility or accomplishment #3]\n\n[Technical tools, collaboration, or outcomes]\n\n[Any metrics, impacts, or stakeholder involvement]\n\n\n\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Team leadership, training, or development]\n\n[Projects involving marketing, data, or web technologies]\n\n[Toolset used or strategies implemented]"
-  },
-  {
-    "objectID": "listings/03-customer-segmentation-clustering.html",
-    "href": "listings/03-customer-segmentation-clustering.html",
-    "title": "Customer Segmentation Using Clustering",
-    "section": "",
-    "text": "Overview\nIn this analysis, customer data was segmented using clustering algorithms to identify meaningful groups. These segments informed targeting strategies and personalization efforts.\n\n\n\n\nLearning Outcomes\n\nClean and prepare customer-level data.\n\nApply clustering techniques to group similar customers.\n\nInterpret clusters to define marketing personas.\n\nRecommend tailored messaging strategies.\n\nSupport targeted campaign development.\n\n\n\n\nKey Skills Gained\n\nK-means clustering\n\nData preprocessing\n\nCustomer profiling\n\nMarket segmentation strategy\n\nR or Python for machine learning"
-  },
-  {
-    "objectID": "listings/05-social-media-engagement.html",
-    "href": "listings/05-social-media-engagement.html",
-    "title": "Social Media Engagement Analysis",
-    "section": "",
-    "text": "Overview\nThis analysis examined engagement metrics across multiple social media platforms to identify content trends, audience preferences, and posting strategies that drive performance.\n\n\n\n\nLearning Outcomes\n\nAggregate and clean social media data.\n\nIdentify high-performing content formats.\n\nUnderstand audience behavior and peak times.\n\nSupport social strategy with data-backed recommendations.\n\nVisualize results in an executive summary.\n\n\n\n\nKey Skills Gained\n\nSocial analytics\n\nPlatform metric APIs\n\nContent performance tracking\n\nAudience insights\n\nStrategic planning"
-  },
-  {
-    "objectID": "resume/Resume.html",
-    "href": "resume/Resume.html",
-    "title": "Professional Summary",
-    "section": "",
-    "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Hi, I’m Rosarie Maramag",
-    "section": "About Me",
-    "text": "About Me\nI hold a Bachelors in Business Administration with a conentration in Marketing from Cal State Fullerton."
-  },
-  {
-    "objectID": "index.html#lets-connect",
-    "href": "index.html#lets-connect",
-    "title": "Hi, I’m Rosarie Maramag",
-    "section": "Let’s Connect",
-    "text": "Let’s Connect\nYou can email me or connect on LinkedIn.\n\nWelcome to my portfolio."
-  },
-  {
-    "objectID": "contact-us/contact-us.html",
-    "href": "contact-us/contact-us.html",
-    "title": "Contact Us",
-    "section": "",
-    "text": "Template"
+    "objectID": "marketing-analytics.html#what-youll-find",
+    "href": "marketing-analytics.html#what-youll-find",
+    "title": "Marketing Analytics",
+    "section": "What You’ll Find",
+    "text": "What You’ll Find\n\nCampaign Performance Analysis: Evaluating the effectiveness of digital marketing efforts using data.\nData Visualization: Turning raw datasets into intuitive dashboards and reports.\nMarketing Mix & Attribution: Exploring how different channels contribute to success.\nCustomer & Market Insights: Using analytics to better understand user behavior and optimize experiences."
   }
 ]
