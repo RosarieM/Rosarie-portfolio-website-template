@@ -70,6 +70,13 @@
     "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
   },
   {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "Warning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nYou can view a PDF version of my résumé here.\n\nProfessional Summary\nResults-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nCollege / Department\nInstitution\n\n\n\n\n[Your Degree]\n[Start – Graduation Year]\n[Your College or Department]\n[Your University]\n\n\n[Previous Degree or Certification]\n[Start – End Year]\n[Your College or Department]\n[Your University]\n\n\n\n\n\nWork Experience\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Responsibility or accomplishment #3]\n\n[Technical tools, collaboration, or outcomes]\n\n[Any metrics, impacts, or stakeholder involvement]\n\n\n\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Team leadership, training, or development]\n\n[Projects involving marketing, data, or web technologies]\n\n[Toolset used or strategies implemented]"
+  },
+  {
     "objectID": "presentation.html#why-retention",
     "href": "presentation.html#why-retention",
     "title": "Retention Marketing: Revolve",
@@ -161,11 +168,39 @@
     "text": "Thank you\nRosarie Maramag\nroseymaramag@gmail.com"
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Résumé",
+    "objectID": "codebook.html",
+    "href": "codebook.html",
+    "title": "Codebook",
     "section": "",
-    "text": "Warning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\nWarning in attr(x, \"match.length\"): 'xfun::attr()' is deprecated.\nUse 'xfun::attr2()' instead.\nSee help(\"Deprecated\")\n\n\nYou can view a PDF version of my résumé here.\n\nProfessional Summary\nResults-oriented marketing and analytics professional with a strong foundation in data analysis, digital strategy, and performance reporting. Skilled in leveraging analytics tools and programming languages to uncover insights and support decision-making across cross-functional teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, JavaScript, Quarto, CMS Platforms, Analytics Tools\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nCollege / Department\nInstitution\n\n\n\n\n[Your Degree]\n[Start – Graduation Year]\n[Your College or Department]\n[Your University]\n\n\n[Previous Degree or Certification]\n[Start – End Year]\n[Your College or Department]\n[Your University]\n\n\n\n\n\nWork Experience\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Responsibility or accomplishment #3]\n\n[Technical tools, collaboration, or outcomes]\n\n[Any metrics, impacts, or stakeholder involvement]\n\n\n\n\n[Job Title], [Company or Organization]\n[Start Date – End Date]\n\n[Responsibility or accomplishment #1]\n\n[Responsibility or accomplishment #2]\n\n[Team leadership, training, or development]\n\n[Projects involving marketing, data, or web technologies]\n\n[Toolset used or strategies implemented]"
+    "text": "This codebook describes every data file used in my reports. price_comparison.csv is in the main folder of the repository, and the two traffic files are in the data folder."
+  },
+  {
+    "objectID": "codebook.html#price_comparison.csv",
+    "href": "codebook.html#price_comparison.csv",
+    "title": "Codebook",
+    "section": "price_comparison.csv",
+    "text": "price_comparison.csv\nUsed in the Marketing Analytics report. I recorded these price ranges while comparing girls’ tops (sizes 2T to 6X) at three retailers.\n\n\n\n\n\n\n\n\nVariable\nType\nDescription\n\n\n\n\nitem\ntext\nItem type: Single Tee with Character, Single Tee, 2-3 Pack Tees, or 2 Piece Match Set\n\n\nretailer\ntext\nBurlington, Ross, or Target\n\n\nlow\nnumber\nLowest price seen for that item, in US dollars\n\n\nhigh\nnumber\nHighest price seen for that item, in US dollars\n\n\n\nMissing data: Target had no 2-3 Pack Tees in my comparison, so that combination has no row.\nDerived variable: mid is the midpoint of each price range, (low + high) / 2. It is calculated in marketing-analytics.qmd."
+  },
+  {
+    "objectID": "codebook.html#datatraffic_sources.csv",
+    "href": "codebook.html#datatraffic_sources.csv",
+    "title": "Codebook",
+    "section": "data/traffic_sources.csv",
+    "text": "data/traffic_sources.csv\nUsed in the Website Traffic Analytics report. Exported from Google Analytics (GA4): Reports, Acquisition, Traffic acquisition.\n\n\n\n\n\n\n\n\nVariable\nType\nDescription\n\n\n\n\nsource\ntext\nChannel that brought the visitor, such as Direct or Organic Social\n\n\nusers\nnumber\nNumber of users from that source"
+  },
+  {
+    "objectID": "codebook.html#datatop_pages.csv",
+    "href": "codebook.html#datatop_pages.csv",
+    "title": "Codebook",
+    "section": "data/top_pages.csv",
+    "text": "data/top_pages.csv\nExported from GA4: Reports, Engagement, Pages and screens.\n\n\n\nVariable\nType\nDescription\n\n\n\n\npage\ntext\nPage title or path\n\n\nviews\nnumber\nNumber of views of that page\n\n\n\nThe two traffic files start empty because tracking began in December 2026. Rows are added as data arrives."
+  },
+  {
+    "objectID": "codebook.html#how-to-reproduce",
+    "href": "codebook.html#how-to-reproduce",
+    "title": "Codebook",
+    "section": "How to reproduce",
+    "text": "How to reproduce\n\nInstall R and Quarto.\nOpen the project and run quarto render.\nThe reports are built from the data files above."
   },
   {
     "objectID": "strategic-marketing.html",
